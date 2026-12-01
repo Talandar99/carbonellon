@@ -1,0 +1,14 @@
+{
+    "name": "carbonellon",
+    "version": "0.1.0",
+    "title": "Carbonellon",
+    "description": "Adds carbon galleon for traversing seas of lava. Unlocked on Vulcanus, with optional support for placement on Cargo Ships waterways.",
+    "author": "Talandar",
+    "dependencies": [
+        "base",
+        "space-age",
+        "? galleon",
+        "? cargo-ships"
+    ],
+    "factorio_version": "2.1"
+}
