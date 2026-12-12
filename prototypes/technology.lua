@@ -1,20 +1,4 @@
-data:extend({
-	{
-		type = "technology",
-		name = "carbonellon",
-		icon = "__carbonellon__/graphics/carbonellon_tech_icon.png",
-		icon_size = 256,
-		prerequisites = { "tungsten-carbide" },
-		effects = {
-			{ type = "unlock-recipe", recipe = "carbonellon" },
-		},
-		research_trigger = {
-			type = "craft-item",
-			item = "carbon",
-			count = 100,
-		},
-	},
-	{
+	local cannonball_tech = {
 		type = "technology",
 		name = "galleon-cannonball",
 		icon = "__carbonellon__/graphics/cannonball1.png",
@@ -32,7 +16,28 @@ data:extend({
 			},
 			time = 30,
 		},
+	}
+	if mods["galleon"] then
+		cannonball_tech.localised_description = { "technology-description.galleon-cannonball-both" }
+	end
+
+data:extend({
+	{
+		type = "technology",
+		name = "carbonellon",
+		icon = "__carbonellon__/graphics/carbonellon_tech_icon.png",
+		icon_size = 256,
+		prerequisites = { "tungsten-carbide" },
+		effects = {
+			{ type = "unlock-recipe", recipe = "carbonellon" },
+		},
+		research_trigger = {
+			type = "craft-item",
+			item = "carbon",
+			count = 100,
+		},
 	},
+	cannonball_tech,
 })
 for i = 1, 7 do
 	local tech = data.raw.technology["stronger-explosives-" .. i]
