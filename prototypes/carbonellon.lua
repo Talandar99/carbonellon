@@ -35,7 +35,7 @@ if mods["space-age"] then
 	}
 end
 carbonellon.guns = {
-	"carbonellon-cannon-gun",
+	"galleon-cannon-gun",
 }
 carbonellon.allow_remote_driving = true
 

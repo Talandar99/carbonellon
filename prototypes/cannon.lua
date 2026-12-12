@@ -1,7 +1,7 @@
 data:extend({
 	{
 		type = "smoke-with-trigger",
-		name = "carbonellon-cannon-smoke",
+		name = "galleon-cannon-smoke",
 		flags = { "not-on-map" },
 		show_when_smoke_off = true,
 		animation = {
@@ -27,7 +27,7 @@ data:extend({
 	},
 	{
 		type = "trivial-smoke",
-		name = "carbonellon-cannon-trail",
+		name = "galleon-cannon-trail",
 		duration = 45,
 		fade_away_duration = 30,
 		spread_duration = 5,
@@ -48,13 +48,13 @@ data:extend({
 	{
 
 		type = "ammo-category",
-		name = "carbonellon-cannon",
+		name = "galleon-cannon",
 		icon = "__carbonellon__/graphics/cannonball1.png",
 		icon_size = 199,
 	},
 	{
 		type = "projectile",
-		name = "carbonellon-cannonball-projectile",
+		name = "galleon-cannonball-projectile",
 		flags = { "not-on-map" },
 		acceleration = 0.015,
 		animation = {
@@ -69,7 +69,7 @@ data:extend({
 		light = { intensity = 0.5, size = 10 },
 		smoke = {
 			{
-				name = "carbonellon-cannon-trail",
+				name = "galleon-cannon-trail",
 				deviation = { 0.1, 0.1 },
 				frequency = 1,
 				position = { 0, 0 },
@@ -90,7 +90,7 @@ data:extend({
 					},
 					{
 						type = "create-entity",
-						entity_name = "carbonellon-cannon-smoke",
+						entity_name = "galleon-cannon-smoke",
 					},
 				},
 			},
@@ -130,22 +130,22 @@ data:extend({
 	},
 	{
 		type = "ammo",
-		name = "carbonellon-cannonball",
+		name = "galleon-cannonball",
 		icon = "__carbonellon__/graphics/cannonball1.png",
 		icon_size = 199,
-		ammo_category = "carbonellon-cannon",
+		ammo_category = "galleon-cannon",
 		magazine_size = 1,
 		subgroup = "ammo",
-		order = "d[rocket]-z[carbonellon-cannonball]",
+		order = "d[rocket]-z[galleon-cannonball]",
 		stack_size = 50,
 		ammo_type = {
-			category = "carbonellon-cannon",
+			category = "galleon-cannon",
 			target_type = "direction",
 			action = {
 				type = "direct",
 				action_delivery = {
 					type = "projectile",
-					projectile = "carbonellon-cannonball-projectile",
+					projectile = "galleon-cannonball-projectile",
 					starting_speed = 0.4,
 					direction_deviation = 0.02,
 					range_deviation = 0.02,
@@ -153,7 +153,7 @@ data:extend({
 					source_effects = {
 						{
 							type = "create-entity",
-							entity_name = "carbonellon-cannon-smoke",
+							entity_name = "galleon-cannon-smoke",
 						},
 						{
 							type = "create-entity",
@@ -166,14 +166,14 @@ data:extend({
 	},
 	{
 		type = "gun",
-		name = "carbonellon-cannon-gun",
+		name = "galleon-cannon-gun",
 		icon = "__carbonellon__/graphics/cannonball1.png",
 		icon_size = 199,
 		subgroup = "gun",
-		order = "a[basic-clips]-z[carbonellon-cannon]",
+		order = "a[basic-clips]-z[galleon-cannon]",
 		attack_parameters = {
 			type = "projectile",
-			ammo_category = "carbonellon-cannon",
+			ammo_category = "galleon-cannon",
 			cooldown = 60,
 			movement_slow_down_factor = 0,
 			projectile_creation_distance = 3.0,

@@ -16,12 +16,12 @@ data:extend({
 	},
 	{
 		type = "technology",
-		name = "carbonellon-cannonball",
+		name = "galleon-cannonball",
 		icon = "__carbonellon__/graphics/cannonball1.png",
 		icon_size = 199,
 		prerequisites = { "military-science-pack", "logistic-science-pack", "carbonellon", "rocketry" },
 		effects = {
-			{ type = "unlock-recipe", recipe = "carbonellon-cannonball" },
+			{ type = "unlock-recipe", recipe = "galleon-cannonball" },
 		},
 		unit = {
 			count = 100,
@@ -39,7 +39,7 @@ for i = 1, 7 do
 	if tech then
 		table.insert(tech.effects, {
 			type = "ammo-damage",
-			ammo_category = "carbonellon-cannon",
+			ammo_category = "galleon-cannon",
 			modifier = 0.075 * i,
 		})
 	end
